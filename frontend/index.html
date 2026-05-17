@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoNomina</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app-shell">
+        <section id="login-view" class="panel">
+            <h1>AutoNomina</h1>
+            <p class="subtitle">Laboratorio academico de nomina y asistencia</p>
+            <div class="form-grid">
+                <label>
+                    Usuario
+                    <input id="username" type="text" placeholder="empleado1">
+                </label>
+                <label>
+                    Contrasena
+                    <input id="password" type="password" placeholder="Empleado123">
+                </label>
+                <button id="login-btn" type="button">Iniciar sesion</button>
+            </div>
+        </section>
+
+        <section id="empleado-view" class="panel hidden">
+            <div class="panel-header">
+                <div>
+                    <h2>Panel de empleado</h2>
+                    <p id="empleado-bienvenida" class="subtitle"></p>
+                </div>
+                <button class="secondary" data-logout="true">Cerrar sesion</button>
+            </div>
+
+            <div id="perfil-card" class="profile-card"></div>
+
+            <div class="actions">
+                <button id="registrar-asistencia-btn" type="button">Registrar asistencia</button>
+            </div>
+
+            <h3>Mis asistencias</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Entrada</th>
+                        <th>Salida</th>
+                        <th>Observacion</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="mis-asistencias-body"></tbody>
+            </table>
+        </section>
+
+        <section id="admin-view" class="panel hidden">
+            <div class="panel-header">
+                <div>
+                    <h2>Panel de administrador</h2>
+                    <p class="subtitle">Gestion de empleados, asistencias y auditoria</p>
+                </div>
+                <button class="secondary" data-logout="true">Cerrar sesion</button>
+            </div>
+
+            <div class="salary-box">
+                <h3>Cambiar salario</h3>
+                <div class="inline-form">
+                    <input id="empleado-id-salario" type="number" placeholder="ID empleado">
+                    <input id="nuevo-salario" type="number" step="0.01" placeholder="Nuevo salario">
+                    <button id="actualizar-salario-btn" type="button">Actualizar salario</button>
+                </div>
+            </div>
+
+            <h3>Empleados</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Usuario</th>
+                        <th>Nombre</th>
+                        <th>Cargo</th>
+                        <th>Departamento</th>
+                        <th>Salario</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="empleados-body"></tbody>
+            </table>
+
+            <h3>Asistencias</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Empleado</th>
+                        <th>Usuario</th>
+                        <th>Entrada</th>
+                        <th>Estado</th>
+                        <th>Accion</th>
+                    </tr>
+                </thead>
+                <tbody id="admin-asistencias-body"></tbody>
+            </table>
+
+            <h3>Auditoria</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Usuario</th>
+                        <th>Rol</th>
+                        <th>Accion</th>
+                        <th>Modulo</th>
+                        <th>Descripcion</th>
+                    </tr>
+                </thead>
+                <tbody id="auditoria-body"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <div id="message-box" class="message-box hidden"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

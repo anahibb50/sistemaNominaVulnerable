@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sistema.Auto.Nomina.API", "Sistema.Auto.Nomina.API\Sistema.Auto.Nomina.API.csproj", "{DDF46A44-607D-4642-BFE2-31C6DDAECF46}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DDF46A44-607D-4642-BFE2-31C6DDAECF46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDF46A44-607D-4642-BFE2-31C6DDAECF46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDF46A44-607D-4642-BFE2-31C6DDAECF46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDF46A44-607D-4642-BFE2-31C6DDAECF46}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DDF46A44-607D-4642-BFE2-31C6DDAECF46} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2D33F8F4-D214-4D19-817C-C373490A84B2}
+	EndGlobalSection
+EndGlobal

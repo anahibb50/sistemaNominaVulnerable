@@ -1,0 +1,6 @@
+@Sistema.Auto.Nomina.API_HostAddress = http://localhost:5068
+
+GET {{Sistema.Auto.Nomina.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

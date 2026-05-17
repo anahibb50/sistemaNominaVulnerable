@@ -1,0 +1,125 @@
+[
+  {
+    "ContainingType": "Sistema.Auto.Nomina.API.Controllers.AdminController",
+    "Method": "ObtenerAsistencias",
+    "RelativePath": "api/admin/asistencias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Sistema.Auto.Nomina.API.Controllers.AdminController",
+    "Method": "EliminarAsistencia",
+    "RelativePath": "api/admin/asistencias/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Sistema.Auto.Nomina.API.Controllers.AdminController",
+    "Method": "ObtenerAuditoria",
+    "RelativePath": "api/admin/auditoria",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Sistema.Auto.Nomina.API.Controllers.AdminController",
+    "Method": "ObtenerEmpleados",
+    "RelativePath": "api/admin/empleados",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Sistema.Auto.Nomina.API.Controllers.AdminController",
+    "Method": "ActualizarSalario",
+    "RelativePath": "api/admin/empleados/{id}/salario",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "Sistema.Auto.Nomina.API.DTOs.ActualizarSalarioRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Sistema.Auto.Nomina.API.Controllers.AsistenciaController",
+    "Method": "ObtenerMisRegistros",
+    "RelativePath": "api/asistencia/mis-registros",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Sistema.Auto.Nomina.API.Controllers.AsistenciaController",
+    "Method": "RegistrarAsistencia",
+    "RelativePath": "api/asistencia/registrar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Sistema.Auto.Nomina.API.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Sistema.Auto.Nomina.API.DTOs.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Sistema.Auto.Nomina.API.DTOs.LoginResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Sistema.Auto.Nomina.API.Controllers.EmpleadoController",
+    "Method": "ObtenerPerfil",
+    "RelativePath": "api/empleado/perfil",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,6 @@
+# Ejemplo deliberadamente inseguro para laboratorio academico.
+# Faltan exclusiones importantes a proposito.
+
+.vs/
+node_modules/
+dist/
